@@ -1,0 +1,39 @@
+body{
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background: darkcyan;
+}
+
+h2{ 
+    color: #333;
+}
+
+.question{
+    background: #fff;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border-left: 7px solid darkblue;
+}
+
+.correct{
+    background-color: darkgreen !important; 
+}
+
+.wrong{
+    background-color: darkred!important; 
+}
+
+button{
+    padding: 12px 24px;
+    font-size: 20px;
+    background:rgba(0, 0, 139, 0.777);
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover{
+    background: #0057b3c8;
+}
